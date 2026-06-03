@@ -4,7 +4,7 @@ This is official Pytorch implementation of "[S2Fusion: Text-Guided Semantic Sele
 
 ## 📌 Key Features
 
-- 🔤 **Text-guided semantic selection** using BERT to control which regions are fused
+- 🔤 **Text-guided semantic selection** using instructions to control which regions are fused
 - 🌐 **Bilingual support** — English and Chinese text prompts both supported
 - 🏗️ **ConvNeXt backbone** with dual-channel (RGB + IR) input
 - 🎯 **Deformable attention decoder** for multi-scale feature fusion
